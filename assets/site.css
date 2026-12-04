@@ -63,6 +63,9 @@ section{padding:88px 0;border-bottom:1px solid var(--line)}
 @media(max-width:640px){.g2,.g3{grid-template-columns:1fr}}
 .g3.pricing-grid{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){.g3.pricing-grid{grid-template-columns:1fr}}
+.ladder .card{display:flex;flex-direction:column;height:100%}
+.ladder .card .btn{margin-top:auto;align-self:flex-start;max-width:100%}
+.ladder .price b{white-space:normal}
 .path-grid{margin-top:36px}
 a.card.path{text-decoration:none;color:inherit;display:flex;flex-direction:column;min-height:100%;transition:border-color .15s,transform .15s}
 a.card.path:hover{border-color:var(--acc);transform:translateY(-2px)}
